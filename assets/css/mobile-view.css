@@ -44,3 +44,55 @@
     min-height: calc(650 * var(--u));
   }
 }
+
+@media (min-width: 1024px) {
+  :root {
+    --u: calc(100vw / 1440);
+  }
+}
+
+@media (max-width: 1023px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .about {
+    gap: clamp(32px, 4.76vw, 64px);
+    width: min(90%, 1210px);
+    padding: clamp(40px, 5.88vw, 79px) 0;
+  }
+
+  .about-copy {
+    gap: clamp(18px, 1.79vw, 24px);
+  }
+
+  .about-eyebrow {
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .about-eyebrow::before {
+    width: 36px;
+    height: 4px;
+  }
+
+  .about h2 {
+    font-size: clamp(32px, 4.61vw, 62px);
+  }
+
+  .about-description {
+    font-size: clamp(16px, 1.49vw, 20px);
+  }
+
+  .about-contact {
+    min-height: 44px;
+    padding: 12px 28px;
+    border-radius: 36px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about {
+    grid-template-columns: 1fr;
+  }
+}
