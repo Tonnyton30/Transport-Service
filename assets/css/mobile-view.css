@@ -1,4 +1,4 @@
-@media (max-width: 900px) {
+@media (max-width: 1023px) {
   .site-nav {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -94,5 +94,43 @@
 @media (max-width: 767px) {
   .about {
     grid-template-columns: 1fr;
+  }
+
+  .get-in-touch-container {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 28px;
+    height: auto;
+    min-height: 0;
+    padding: 40px 24px;
+  }
+
+  .get-in-touch h3 {
+    margin: 0 0 12px;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+  }
+
+  .get-in-touch h1 {
+    max-width: 22ch;
+    margin: 0;
+    font-size: clamp(28px, 8vw, 40px);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+  }
+
+  .explore-more-button-container {
+    justify-content: center;
+  }
+
+  .explore-more-button {
+    width: 100%;
+    max-width: 280px;
+    min-height: 52px;
+    height: auto;
+    padding: 14px 20px;
+    border-radius: 12px;
+
   }
 }
