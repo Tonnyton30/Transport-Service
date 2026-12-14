@@ -20,7 +20,7 @@
 }
 
 body {
-  margin: 0;
+  margin:0;
   font-size: calc(16 * var(--u));
 }
 
@@ -294,7 +294,6 @@ body {
   color: #fff;
   font: inherit;
   font-weight: 700;
-  cursor: not-allowed;
 }
 
 .about-contact:focus-visible {
@@ -343,3 +342,12 @@ body {
   color: #fff;
   font: inherit;
 }
+
+.explore-more-button:hover{
+  background-color: #2a2929;
+}
+
+.explore-more-button:active{
+  background-color:#2a2929;
+}
+
