@@ -1,0 +1,23 @@
+{
+  "kit": "everysprint",
+  "version": "1.0.1",
+  "mode": "lite",
+  "projectType": "website",
+  "tracks": {
+    "design": true,
+    "ai": false
+  },
+  "chatStyle": "focus",
+  "currentStage": 7,
+  "currentSprint": 1,
+  "gates": {
+    "1": "waived",
+    "2": "passed",
+    "3": "waived",
+    "4": "passed",
+    "5": "passed",
+    "6": "passed",
+    "7": "pending"
+  },
+  "lastSyncCommit": null
+}

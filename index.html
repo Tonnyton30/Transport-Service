@@ -10,26 +10,30 @@
         rel="stylesheet">
     <link rel="stylesheet" href="./assets/css/style.css">
     <link rel="stylesheet" href="./assets/css/mobile-view.css">
-    <title>Luzon Transport</title>
+    <meta name="description" content="MMMRA Transport Service — Safe, fast, and reliable passenger and cargo transport to any point of Luzon.">
+    <title>MMMRA Transport Service</title>
 </head>
 
 <body>
-    <header class="site-header">
-        <div class="announcement-bar" id="announcement">Book a ride with us!</div>
+    <header class="site-header" id="top">
+        <div class="announcement-bar" id="announcement">
+            <span>Daily cargo &amp; passenger dispatch across Luzon</span>
+            <a class="announcement-link" href="#get-in-touch">Inquire now &rarr;</a>
+        </div>
         <nav class="site-nav" aria-label="Main navigation">
-            <a class="brand" href="#" aria-label="Trans port Service home">
-                <img src="./assets/images/78f6f4c9-9fb3-4e37-8a20-80fa9e3defdc.jpg" alt="MMRA Transport Service">
+            <a class="brand" href="#top" aria-label="MMMRA Transport Service home">
+                <img src="./assets/images/78f6f4c9-9fb3-4e37-8a20-80fa9e3defdc.jpg" alt="MMMRA Transport Service">
             </a>
             <ul class="navbar">
-                <li><a class="has-dropdown" href="#routes">Routes</a></li>
-                <li><a class="has-dropdown" href="#fleet">Our fleet</a></li>
-                <li><a href="#rates">Rates</a></li>
-                <li><a href="#faq">FAQs</a></li>
+                <li><a href="#routes" data-upcoming="Routes">Routes</a></li>
+                <li><a href="#fleet" data-upcoming="Our fleet">Our fleet</a></li>
+                <li><a href="#rates" data-upcoming="Rates">Rates</a></li>
+                <li><a href="#faq" data-upcoming="FAQs">FAQs</a></li>
                 <li><a href="#contact">About us</a></li>
             </ul>
             <div class="nav-actions">
                 <a class="nav-button nav-button-quiet" href="#contact">Contact</a>
-                <a class="nav-button nav-button-primary" href="#rates">Book a ride</a>
+                <a class="nav-button nav-button-primary" href="#get-in-touch">Book a ride</a>
             </div>
         </nav>
     </header>
@@ -37,43 +41,54 @@
     <main>
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero-content">
-                <p class="eyebrow">SAFE • FAST • RELIABLE</p>
+                <p class="eyebrow">Safe &bull; Fast &bull; Reliable</p>
                 <h1 id="hero-title">To any point of Luzon</h1>
-                <button class="cta" type="button">Our services</button>
+                <p class="hero-subtitle">
+                    Dependable vans, careful dispatch, and on-time cargo and passenger trips built for businesses and daily commuters.
+                </p>
+                <div class="hero-actions">
+                    <a class="cta cta-primary" href="#get-in-touch">Our services</a>
+                    <a class="cta cta-secondary" href="#contact">About MMMRA</a>
+                </div>
             </div>
         </section>
 
         <section class="about" id="contact" aria-labelledby="about-title">
             <div class="about-copy">
-                <p class="about-eyebrow">ABOUT US</p>
+                <p class="section-eyebrow">About us</p>
                 <h2 id="about-title">
                     Moving what<br>
                     matters, <span>on time,</span><br>
                     every time.
                 </h2>
                 <p class="about-description">
-                    MMMRA connects people and cargo with a modern fleet, careful planning
+                    MMMRA Transport Service connects people and cargo with a modern fleet, careful planning,
                     and a team that picks up the phone. From a single pallet to a daily
                     route, we treat every delivery as our own.
                 </p>
-                <button class="about-contact" type="button">Contact us</button>
+                <a class="about-contact" href="#get-in-touch">Contact us</a>
             </div>
 
-            <img class="about-photo" src="./assets/images/images (3).jpg"
-                alt="A white Mitsubishi L300 transport van on the road">
+            <div class="about-media">
+                <img class="about-photo" src="./assets/images/images (3).jpg"
+                    alt="A white Mitsubishi L300 transport van on the road">
+            </div>
         </section>
 
-
-        <section class="get-in-touch-container">
+        <section class="get-in-touch-container" id="get-in-touch" aria-labelledby="contact-title">
             <div class="get-in-touch">
-                <h3>GET IN TOUCH</h3>
-                <h1>We provide professional logistics and transport solutions for your business</h1>
+                <p class="section-eyebrow section-eyebrow-light">Get in touch</p>
+                <h2 id="contact-title">We provide professional logistics and transport solutions for your business</h2>
             </div>
             <div class="explore-more-button-container">
-                <button class="explore-more-button">EXPLORE MORE</button>
+                <a class="explore-more-button" href="#contact">Explore more</a>
             </div>
         </section>
     </main>
+
+    <div class="toast" id="nav-toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./assets/js/script.js" defer></script>
 </body>
 
 </html>
